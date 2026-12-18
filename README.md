@@ -60,6 +60,8 @@ Generated files, logs and console output are not distributed with this code.
 
 ## How to cite
 
+Version 1.0: https://doi.org/10.5281/zenodo.25371504
+
 The manuscript is in preparation for submission. To cite the code, use the software citation in `CITATION.cff` (version 1.0).
 
 **Corresponding author:** Junhyung Kim, Department of Psychiatry and Workplace Mental Health Institute, Kangbuk Samsung Hospital, Sungkyunkwan University School of Medicine, Seoul, Republic of Korea.
